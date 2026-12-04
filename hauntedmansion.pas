@@ -1523,7 +1523,7 @@ begin
   Writeln('          SWG-Perkins');
   Writeln;
   Writeln;
-  Writeln('Hit any key to begin adventure');
+  Writeln('Hit any key to begin adventure ...');
   ReadKey;
 end;
 
